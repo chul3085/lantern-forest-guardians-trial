@@ -4,7 +4,9 @@
 
 ## 받기
 
-**[APK 받기 (안드로이드, 약 91MB)](https://github.com/chul3085/lantern-forest-guardians-trial/releases/latest/download/lantern-forest-guardians.apk)**
+**[APK 받기 (안드로이드, 약 91MB)](https://github.com/chul3085/lantern-forest-guardians-trial/raw/main/lantern-forest-guardians.apk)**
+
+지금 판: 0.1
 
 1. 휴대폰에서 위 링크를 눌러 파일을 받습니다.
 2. 받은 파일을 엽니다. "출처를 알 수 없는 앱" 안내가 나오면 지금 쓰는 브라우저의 설치를 허용합니다.
